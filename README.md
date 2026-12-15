@@ -8,22 +8,19 @@ Proyek Fisika Terapan (Mekanika Fluida), Teknik Instrumentasi ITS.
 
 **Dosen:** Ahmad Radhy, S.Si., M.Si.
 
-## Tentang
-Simulasi pengaruh tinggi cairan, bukaan klem, dan ukuran jarum terhadap debit infus gravitasi, menggunakan model Hagen-Poiseuille dan model non-linear dengan rugi minor.
-
-## Isi
-- `infus_model.py` : simulasi utama (RK4, regresi, ketidakpastian)
-- `infus_gui.py` : simulasi interaktif
-- `infus_matlab/validasi_infus.m` : validasi silang hitungan
-- `gnuplot/plot_semua.gp` : pembuat grafik
+## Struktur
+- `src/` : simulasi Python (model dan GUI)
+- `matlab/` : validasi silang hitungan
+- `gnuplot/` : pembuat grafik
 - `data/`, `figures/` : hasil simulasi
-- `PAPER.tex` : laporan
+- `report/` : laporan (tex, pdf, referensi)
 
-## Cara Menjalankan
-1. `pip install numpy matplotlib`
-2. `python infus_model.py`
-3. Jalankan `infus_matlab/validasi_infus.m` di MATLAB
+## Cara Menjalankan (dari folder utama)
+1. `pip install -r requirements.txt`
+2. `python src/infus_model.py`
+3. Jalankan `matlab/validasi_infus.m` di MATLAB
 4. `gnuplot gnuplot/plot_semua.gp`
+5. `pdflatex -output-directory=report report/laporan_infus.tex`
 
 ## Catatan
 Data uji bersifat sintetik (hasil simulasi), bukan pengukuran fisik.
